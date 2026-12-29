@@ -2,3 +2,7 @@ name = "bpb-worker-panel"
 main = "dist/worker.js"
 compatibility_date = "2026-12-29"
 workers_dev = true
+
+[[kv_namespaces]]
+binding = "BPB"
+id = "a707bae7c93a4e969a7c9ac440e4332a"
